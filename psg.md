@@ -16,5 +16,5 @@ Make some waveform.
 | `wft.SQU` | square wave |
 | `wft.TRI` | triangle wave |
 | `wft.SAW` | sawtooth wave |
-| `wft.SIN` | sin wave |
+| `wft.SIN` | sine wave |
 | `wft.NOI` | noise wave |
