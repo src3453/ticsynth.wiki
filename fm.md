@@ -1,3 +1,5 @@
+## Description
+This function provides FM synthesis with two sine waves.
 ## Usage
 `fm(modint, freq, freq2[,frame])`
 ## Parameters

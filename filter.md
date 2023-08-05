@@ -1,3 +1,5 @@
+## Description
+Apply filter to waveform.
 ## Usage
 `filter(input, cutoff[, filtType[, q[, omega[, a0[, a1[, a2[, b0[, b1[, b1f[, b2]]]]]]]]]])`
 ## Parameters

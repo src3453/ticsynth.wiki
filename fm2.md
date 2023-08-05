@@ -1,3 +1,5 @@
+## Description
+Simmilar to `fm`, but you can use any waveforms to carrier.
 ## Usage
 `fm2(carrier, modint, freq[, frame])`
 ## Parameters

@@ -1,3 +1,5 @@
+## Description
+Make some waveform.
 ## Usage
 `psg(wftype[, vol[, freq[, duty[, phase]]]])`
 ## Parameters
