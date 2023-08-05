@@ -6,4 +6,4 @@
 | `modint` | `float` | intensity of modulation. |
 | `freq` | `float` | modulator frequency. |
 | `freq2` | `float` | carrier freqency. |
-| `frame` | `float` | calc frame addition.(optional) |
+| `frame` | `float` | time parameter of calculation.(optional) |

@@ -6,8 +6,9 @@
 - [fm2](fm2)
 - [filter](filter)
 - [psg](psg)
+- [peekwfrl](peekwfrl)
 - [wfsum](wfsum)
 - [wfmod](wfmod)
 - [wfmul](wfmul)
-- 
+- [wfclip](wfclip)
 
