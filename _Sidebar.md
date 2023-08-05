@@ -5,6 +5,7 @@
 - [fm](fm)
 - [fm2](fm2)
 - [filter](filter)
+- [normalize](normalize)
 - [psg](psg)
 - [peekwfrl](peekwfrl)
 - [wfsum](wfsum)
