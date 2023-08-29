@@ -4,6 +4,7 @@
 ### Functions
 - [fm](fm)
 - [fm2](fm2)
+- [fm3](fm3)
 - [filter](filter)
 - [normalize](normalize)
 - [psg](psg)
